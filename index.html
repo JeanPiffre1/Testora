@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="description" content="ØRA — vêtements oversize, séries limitées." />
+  <title>ØRA — Wear the moment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-mark">Ø</div>
+    <div class="loader-line"><span></span></div>
+    <div class="loader-copy">ENTRER DANS L’UNIVERS</div>
+  </div>
+
+  <header class="nav">
+    <button class="menu-toggle magnetic" aria-label="Ouvrir le menu"><span></span><span></span></button>
+    <a class="wordmark" href="#top" aria-label="Accueil ØRA">ØRA</a>
+    <div class="nav-actions">
+      <button class="sound-toggle magnetic" aria-label="Activer l'ambiance"><span class="sound-bars"><i></i><i></i><i></i></span></button>
+      <button class="cart-toggle magnetic" aria-label="Voir le panier">PANIER <sup>0</sup></button>
+    </div>
+  </header>
+
+  <aside class="menu-panel">
+    <div class="menu-orbit">Ø</div>
+    <nav>
+      <a href="#collection" data-index="01">Collection</a>
+      <a href="#manifesto" data-index="02">Manifeste</a>
+      <a href="#experience" data-index="03">Expérience</a>
+    </nav>
+    <div class="menu-foot"><span>Rodez — France</span><span>Instagram ↗</span></div>
+  </aside>
+
+  <aside class="cart-panel">
+    <div class="cart-head"><span>Votre sélection</span><button class="cart-close">FERMER</button></div>
+    <div class="cart-items"><p class="cart-empty">Votre panier attend sa première pièce.</p></div>
+    <div class="cart-footer">
+      <div><span>TOTAL</span><strong class="cart-total">0,00 €</strong></div>
+      <button class="checkout">PASSER COMMANDE <span>↗</span></button>
+      <small>Paiement sécurisé — bientôt disponible</small>
+    </div>
+  </aside>
+  <div class="scrim"></div>
+
+  <main id="top" class="home-page">
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-type" aria-hidden="true">ØRA</div>
+      <div class="hero-product stage-card" data-tilt>
+        <div class="product-aura"></div>
+        <img src="assets/cutouts/nocturne.png" alt="T-shirt ØRA Nocturne détouré en lévitation" />
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">DROP 01 — ÉDITION LIMITÉE</p>
+        <h1 class="reveal">Wear the<br><em>moment.</em></h1>
+        <div class="hero-bottom reveal">
+          <p>Des silhouettes libres.<br>Des instants à porter.</p>
+          <a class="round-cta magnetic" href="#collection"><span>DÉCOUVRIR</span><i>↓</i></a>
+        </div>
+      </div>
+      <div class="scroll-cue"><span>SCROLL TO EXPLORE</span><i></i></div>
+    </section>
+
+    <section class="marquee" aria-label="Signature ØRA">
+      <div><span>ØRA — ESSENTIAL FORMS</span><i>✦</i><span>LIMITED SERIES</span><i>✦</i><span>WEAR THE MOMENT</span><i>✦</i></div>
+      <div aria-hidden="true"><span>ØRA — ESSENTIAL FORMS</span><i>✦</i><span>LIMITED SERIES</span><i>✦</i><span>WEAR THE MOMENT</span><i>✦</i></div>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <div class="section-number">01 / PHILOSOPHIE</div>
+      <p class="manifesto-text">ØRA explore l’espace entre <em>le calme</em> et le mouvement. Des pièces pensées comme des souvenirs : simples au premier regard, <em>inoubliables</em> quand on s’en approche.</p>
+      <div class="floating-mark">Ø</div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-head">
+        <div><span>02 / COLLECTION</span><h2>Choisis ton <em>aura.</em></h2></div>
+        <p>12 variations. Une même coupe oversize.<br>Séries limitées — S à XL.</p>
+      </div>
+
+      <div class="featured-viewer" id="experience">
+        <div class="viewer-visual">
+          <div class="viewer-index">01</div>
+          <div class="viewer-stage" data-tilt>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <img class="viewer-image" src="assets/cutouts/nocturne.png" alt="ØRA Nocturne détouré" />
+          </div>
+          <div class="drag-hint">GLISSEZ <span>↔</span></div>
+        </div>
+        <div class="viewer-info">
+          <span class="viewer-category">SIGNATURE FLORALE</span>
+          <h3 class="viewer-name">Nocturne</h3>
+          <p class="viewer-description">Noir profond, broderie ton sur ton et composition florale ivoire.</p>
+          <div class="viewer-price">27,99 €</div>
+          <div class="size-picker" aria-label="Choisir une taille">
+            <button>S</button><button class="active">M</button><button>L</button><button>XL</button>
+          </div>
+          <button class="add-to-cart magnetic">AJOUTER AU PANIER <span>+</span></button>
+          <button class="view-product">VOIR LA FICHE PRODUIT <span>↗</span></button>
+          <div class="viewer-nav"><button class="prev">← PRÉC.</button><div class="progress"><i></i></div><button class="next">SUIV. →</button></div>
+        </div>
+      </div>
+
+      <div class="product-grid" aria-label="Tous les modèles"></div>
+    </section>
+
+    <section class="story">
+      <div class="story-card story-dark">
+        <span>MATIÈRE</span>
+        <h2>Le détail<br>fait <em>tout.</em></h2>
+        <p>Broderie ton sur ton, coton doux et coupe ample : chaque détail existe pour être ressenti.</p>
+        <div class="story-detail" data-tilt><img src="assets/Broderie(2).jpg" alt="Détail de la broderie ØRA noire" /></div>
+      </div>
+      <div class="story-card story-light">
+        <div class="giant-o">Ø</div>
+        <span>VISION</span>
+        <blockquote>« La mode passe.<br>L’<em>aura</em> reste. »</blockquote>
+        <div class="stamp">DESIGNED<br>IN FRANCE<br>— 2026</div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <span>RESTER DANS L’ORBE</span>
+      <h2>Le prochain drop<br>commence <em>ici.</em></h2>
+      <form><input type="email" placeholder="VOTRE E-MAIL" aria-label="Votre e-mail" required><button type="submit">REJOINDRE →</button></form>
+    </section>
+  </main>
+
+  <section class="route-page product-page" aria-live="polite">
+    <button class="route-back" data-route-home>← RETOUR À LA COLLECTION</button>
+    <div class="product-page-layout">
+      <div class="product-page-visual">
+        <div class="product-page-count">01 / 12</div>
+        <div class="product-page-orbit"></div>
+        <img class="product-page-image" src="assets/cutouts/nocturne.png" alt="T-shirt ØRA Nocturne détouré">
+        <span class="product-page-hint">DÉPLACEZ LE CURSEUR POUR EXPLORER</span>
+      </div>
+      <div class="product-page-info">
+        <span class="product-page-cat">SIGNATURE FLORALE</span>
+        <h1 class="product-page-name">Nocturne</h1>
+        <p class="product-page-desc"></p>
+        <div class="product-page-price">27,99 €</div>
+        <div class="product-meta"><span>COUPE</span><strong>Oversize unisexe</strong><span>MATIÈRE</span><strong>Coton doux premium</strong></div>
+        <label>CHOISIR LA TAILLE</label>
+        <div class="product-size-picker"><button>S</button><button class="active">M</button><button>L</button><button>XL</button></div>
+        <button class="product-add">AJOUTER AU PANIER <span>+</span></button>
+        <div class="product-services"><span>Livraison suivie</span><span>Retours sous 14 jours</span><span>Paiement sécurisé prochainement</span></div>
+      </div>
+    </div>
+    <div class="product-switcher"><button class="product-previous">← <span>MODÈLE PRÉCÉDENT</span></button><div class="product-switch-mark">Ø</div><button class="product-next"><span>MODÈLE SUIVANT</span> →</button></div>
+  </section>
+
+  <section class="route-page cart-page" aria-live="polite">
+    <div class="cart-page-head"><button class="route-back" data-route-home>← CONTINUER MES ACHATS</button><span>VOTRE SÉLECTION</span></div>
+    <div class="cart-page-title"><h1>Panier <sup class="cart-page-count">0</sup></h1><p>Des pièces choisies avec intention.</p></div>
+    <div class="cart-page-layout">
+      <div class="cart-page-items"></div>
+      <aside class="cart-summary">
+        <span>RÉCAPITULATIF</span>
+        <div><small>Sous-total</small><strong class="summary-subtotal">0,00 €</strong></div>
+        <div><small>Livraison</small><strong>Calculée à l’étape suivante</strong></div>
+        <div class="summary-total"><small>Total</small><strong>0,00 €</strong></div>
+        <button class="go-checkout">CONTINUER VERS LE PAIEMENT <span>→</span></button>
+        <button class="empty-cart">VIDER LE PANIER</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="route-page checkout-page">
+    <div class="checkout-top"><button class="route-back" data-route-cart>← RETOUR AU PANIER</button><span>COMMANDE SÉCURISÉE</span></div>
+    <div class="checkout-layout">
+      <form class="checkout-form">
+        <span>ÉTAPE 01 / COORDONNÉES</span><h1>Finaliser<br><em>la commande.</em></h1>
+        <div class="form-grid"><label>Prénom<input required name="firstname"></label><label>Nom<input required name="lastname"></label><label class="full">E-mail<input required type="email" name="email"></label><label class="full">Adresse<input required name="address"></label><label>Code postal<input required name="postcode"></label><label>Ville<input required name="city"></label></div>
+        <button type="submit">VALIDER LA COMMANDE TEST <span>→</span></button>
+        <small>Aucun paiement réel n’est effectué dans ce prototype.</small>
+      </form>
+      <aside class="checkout-summary"><span>VOTRE COMMANDE</span><div class="checkout-items"></div><div class="checkout-total"><small>TOTAL</small><strong>0,00 €</strong></div></aside>
+    </div>
+  </section>
+
+  <div class="toast" role="status"></div>
+  <div class="order-confirmation"><div><span>Ø</span><h2>Commande test confirmée.</h2><p>Le parcours fonctionne. Aucun paiement n’a été débité.</p><button data-route-home>RETOUR À L’ACCUEIL</button></div></div>
+
+  <footer>
+    <a class="footer-logo" href="#top">ØRA</a>
+    <div class="footer-links"><a href="#">Instagram</a><a href="#">Livraison</a><a href="#">Retours</a><a href="#">Mentions légales</a></div>
+    <div class="footer-bottom"><span>© 2026 ØRA</span><span>MADE WITH INTENTION</span><button class="to-top">RETOUR EN HAUT ↑</button></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
